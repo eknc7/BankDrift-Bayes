@@ -1,0 +1,43 @@
+|--- num__nr.employed <= -1.10
+|   |--- num__pdays <= -5.02
+|   |   |--- cat__day_of_week_mon <= 0.50
+|   |   |   |--- num__nr.employed <= -2.02
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |   |--- num__nr.employed >  -2.02
+|   |   |   |   |--- truncated branch of depth 4
+|   |   |--- cat__day_of_week_mon >  0.50
+|   |   |   |--- cat__marital_single <= 0.50
+|   |   |   |   |--- truncated branch of depth 3
+|   |   |   |--- cat__marital_single >  0.50
+|   |   |   |   |--- truncated branch of depth 2
+|   |--- num__pdays >  -5.02
+|   |   |--- cat__contact_telephone <= 0.50
+|   |   |   |--- num__nr.employed <= -2.13
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |   |--- num__nr.employed >  -2.13
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |--- cat__contact_telephone >  0.50
+|   |   |   |--- num__euribor3m <= -1.70
+|   |   |   |   |--- class: 1
+|   |   |   |--- num__euribor3m >  -1.70
+|   |   |   |   |--- truncated branch of depth 5
+|--- num__nr.employed >  -1.10
+|   |--- num__cons.conf.idx <= -1.33
+|   |   |--- num__euribor3m <= -1.29
+|   |   |   |--- num__pdays <= -5.08
+|   |   |   |   |--- class: 1
+|   |   |   |--- num__pdays >  -5.08
+|   |   |   |   |--- truncated branch of depth 4
+|   |   |--- num__euribor3m >  -1.29
+|   |   |   |--- cat__month_apr <= 0.50
+|   |   |   |   |--- truncated branch of depth 4
+|   |   |   |--- cat__month_apr >  0.50
+|   |   |   |   |--- truncated branch of depth 5
+|   |--- num__cons.conf.idx >  -1.33
+|   |   |--- cat__month_oct <= 0.50
+|   |   |   |--- num__pdays <= -5.05
+|   |   |   |   |--- truncated branch of depth 3
+|   |   |   |--- num__pdays >  -5.05
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |--- cat__month_oct >  0.50
+|   |   |   |--- class: 1

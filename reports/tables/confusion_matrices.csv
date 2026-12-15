@@ -1,0 +1,10 @@
+﻿model,tn,fp,fn,tp
+Baseline (çoğunluk/prior),5483,0,696,0
+Naive Bayes (Gaussian),4728,755,264,432
+Lojistik regresyon (ağırlıksız),5027,456,294,402
+Lojistik regresyon (dengeli),5039,444,311,385
+Karar ağacı (CART),5012,471,283,413
+Rastgele orman,5056,427,292,404
+Histogram gradyan artırma (ağırlıksız),5057,426,292,404
+Histogram gradyan artırma (dengeli),5043,440,283,413
+Çok katmanlı algılayıcı (MLP),5123,360,355,341

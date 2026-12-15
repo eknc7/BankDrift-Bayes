@@ -1,0 +1,46 @@
+# Python / Virtual Environments / Caches
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Temporary, Lock & OS Files
+~$*.docx
+~$*.xlsx
+~$*.pptx
+~$*.doc
+*.tmp
+*.bak
+*.log
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Regenerable Large Data Artifacts
+data/processed/*.csv
+
+# Local Backups, Legacy Archives, Drafts & Internal Course/Audit Notes
+_teslim_denetimi_yedegi_*/
+deliverables/*.zip
+deliverables/figures/
+deliverables/tables/
+deliverables/README.md
+deliverables/teslim_kontrol_listesi.md
+deliverables/hoca_sorulari_ve_proje_rehberi.md
+reports/nihai_rapor.docx
+reports/FINAL_*.md
+reports/INDEPENDENT_ACADEMIC_AUDIT.md
+reports/hoca_sorulari_ve_proje_rehberi.md
+reports/teslim_kontrol_listesi.md
+FINAL_RELEASE_CHECKLIST.md
+FINAL_RELEASE_SUMMARY.md
+references/
+build_report.py
+ON_TASLAK.md
+ön_taslak_*.docx

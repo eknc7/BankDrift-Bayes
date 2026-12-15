@@ -1,0 +1,105 @@
+{
+  "protocol_b_month_boundary_overlap": {
+    "apr_2009_total": 2458,
+    "apr_2009_in_train": 860,
+    "apr_2009_in_val": 1598,
+    "may_2009_total": 5794,
+    "may_2009_in_val": 4580,
+    "may_2009_in_test": 1214
+  },
+  "month_block_split": {
+    "train_blocks": "1–8 (Mayıs 2008 – Mart 2009)",
+    "val_blocks": "9–10 (Nisan 2009 – Mayıs 2009)",
+    "test_blocks": "11–26 (Haziran 2009 – Kasım 2010)",
+    "sizes": {
+      "train": 27972,
+      "validation": 8252,
+      "test": 4964
+    },
+    "target_rates": {
+      "train": 0.052373802373802375,
+      "validation": 0.11706253029568589,
+      "test": 0.4450040290088638
+    }
+  },
+  "metrics": [
+    {
+      "model_key": "baseline",
+      "model": "Baseline (çoğunluk/prior)",
+      "threshold": 0.5,
+      "accuracy": 0.5549959709911362,
+      "precision_yes": 0.0,
+      "recall_yes": 0.0,
+      "f1_yes": 0.0,
+      "roc_auc": 0.5,
+      "pr_auc_average_precision": 0.4450040290088638,
+      "brier_score": 0.38977918677415757,
+      "ece": 0.37789382582865183
+    },
+    {
+      "model_key": "logistic_regression_unweighted",
+      "model": "Lojistik regresyon (ağırlıksız)",
+      "threshold": 0.15499999999999997,
+      "accuracy": 0.5149073327961321,
+      "precision_yes": 0.4748292436124462,
+      "recall_yes": 0.8497057492077863,
+      "f1_yes": 0.6092177864329763,
+      "roc_auc": 0.6407080751159051,
+      "pr_auc_average_precision": 0.5712847438558187,
+      "brier_score": 0.2539976835494844,
+      "ece": 0.14141171868956864
+    },
+    {
+      "model_key": "logistic_regression",
+      "model": "Lojistik regresyon (dengeli)",
+      "threshold": 0.7499999999999999,
+      "accuracy": 0.5640612409347301,
+      "precision_yes": 0.5068618481244281,
+      "recall_yes": 0.7523766410140335,
+      "f1_yes": 0.6056851311953353,
+      "roc_auc": 0.6367721883500841,
+      "pr_auc_average_precision": 0.5638121870368429,
+      "brier_score": 0.3613334210544084,
+      "ece": 0.35613361984742126
+    },
+    {
+      "model_key": "hist_gradient_boosting",
+      "model": "Histogram gradyan artırma (dengeli)",
+      "threshold": 0.05,
+      "accuracy": 0.4450040290088638,
+      "precision_yes": 0.4450040290088638,
+      "recall_yes": 1.0,
+      "f1_yes": 0.615920814164227,
+      "roc_auc": 0.6162843145390209,
+      "pr_auc_average_precision": 0.5659797634902068,
+      "brier_score": 0.2729845894331579,
+      "ece": 0.19206852206786248
+    },
+    {
+      "model_key": "mlp",
+      "model": "Çok katmanlı algılayıcı (MLP)",
+      "threshold": 0.44499999999999995,
+      "accuracy": 0.5537872683319903,
+      "precision_yes": 0.485,
+      "recall_yes": 0.04391127206880942,
+      "f1_yes": 0.0805313408053134,
+      "roc_auc": 0.6142650220718904,
+      "pr_auc_average_precision": 0.5420465674795873,
+      "brier_score": 0.31417117127514593,
+      "ece": 0.27747933777676026
+    },
+    {
+      "model_key": "random_forest",
+      "model": "Rastgele orman",
+      "threshold": 0.21999999999999997,
+      "accuracy": 0.6037469782433521,
+      "precision_yes": 0.5719381688466112,
+      "recall_yes": 0.4354911724762336,
+      "f1_yes": 0.4944744281675662,
+      "roc_auc": 0.6030236805544715,
+      "pr_auc_average_precision": 0.5335673710158965,
+      "brier_score": 0.2980421641417338,
+      "ece": 0.23991113519262522
+    }
+  ]
+}

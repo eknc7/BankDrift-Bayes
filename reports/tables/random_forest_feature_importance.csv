@@ -1,0 +1,16 @@
+﻿feature,gini_importance
+num__euribor3m,0.1483890775197322
+num__nr.employed,0.1405157932064175
+num__pdays,0.09479137854379377
+cat__poutcome_success,0.08120679074121634
+num__emp.var.rate,0.061706045346536266
+num__cons.conf.idx,0.06150064774830124
+num__age,0.06070970926702382
+num__cons.price.idx,0.04831723697422488
+num__campaign,0.023096448913972594
+num__previous,0.0212926195279037
+cat__poutcome_nonexistent,0.014806141861295452
+cat__poutcome_failure,0.014149263437291946
+cat__contact_cellular,0.013253991100726817
+cat__month_may,0.011767452998121167
+cat__contact_telephone,0.011602216673720862
