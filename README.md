@@ -15,6 +15,19 @@
 
 ---
 
+## Öne Çıkan Grafikler
+
+### 1. 2008–2010 Makroekonomik Dağılım Kayması (Euribor ve Abonelik Oranı)
+![Makroekonomik Dağılım Kayması](reports/figures/sekil_8_zamansal_rejim_kaymasi.png)
+
+### 2. Olasılık Kalibrasyonu ve Güvenilirlik Diyagramı (Dengeli HGB)
+![Olasılık Kalibrasyonu](reports/figures/sekil_9_kalibrasyon_guvenilirlik.png)
+
+### 3. Bayesçi Maliyet-Duyarlı Kâr Eğrisi (1.000 Müşteri Başına Net Kâr)
+![Bayesçi Kâr Eğrisi](reports/figures/sekil_10_bayes_kar_egrisi.png)
+
+---
+
 ## Veri Seti
 
 - **Kaynak:** [UCI Bank Marketing Dataset](https://doi.org/10.24432/C5K306) (`data/raw/bank-additional-full.csv`, CC BY 4.0)
